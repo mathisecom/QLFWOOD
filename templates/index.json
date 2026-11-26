@@ -9,6 +9,50 @@
  */
 {
   "sections": {
+    "slideshow_WzbjbT": {
+      "type": "slideshow",
+      "blocks": {
+        "image_nh3xkT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/PC_QLFWOOD.jpg",
+            "mobile_image": "shopify://shop_images/BANNER_MOBILE_11.jpg",
+            "content_max_width": 780,
+            "mobile_text_position": "place-self-center text-center",
+            "desktop_text_position": "sm:place-self-center sm:text-center",
+            "subheading": "",
+            "title": "",
+            "heading_tag": "h0",
+            "button_text": "",
+            "button_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "background": "",
+            "background_gradient": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_nh3xkT"
+      ],
+      "disabled": true,
+      "name": "Slideshow",
+      "settings": {
+        "full_width": true,
+        "allow_transparent_header": false,
+        "show_initial_transition": false,
+        "image_size": "auto",
+        "controls_type": "dots",
+        "transition_type": "fade_with_text",
+        "autoplay": false,
+        "cycle_speed": 6,
+        "background": "#f2f2f2",
+        "background_gradient": ""
+      }
+    },
     "slideshow_pPBVGz": {
       "type": "slideshow",
       "blocks": {
@@ -166,50 +210,6 @@
         "padding_bottom": 12
       }
     },
-    "slideshow_WzbjbT": {
-      "type": "slideshow",
-      "blocks": {
-        "image_nh3xkT": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/PC_QLFWOOD.jpg",
-            "mobile_image": "shopify://shop_images/BANNER_MOBILE_11.jpg",
-            "content_max_width": 780,
-            "mobile_text_position": "place-self-center text-center",
-            "desktop_text_position": "sm:place-self-center sm:text-center",
-            "subheading": "",
-            "title": "",
-            "heading_tag": "h0",
-            "button_text": "",
-            "button_link": "",
-            "text_color": "#ffffff",
-            "button_background": "#ffffff",
-            "button_text_color": "#000000",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0,
-            "background": "",
-            "background_gradient": ""
-          }
-        }
-      },
-      "block_order": [
-        "image_nh3xkT"
-      ],
-      "disabled": true,
-      "name": "Slideshow",
-      "settings": {
-        "full_width": true,
-        "allow_transparent_header": false,
-        "show_initial_transition": false,
-        "image_size": "auto",
-        "controls_type": "dots",
-        "transition_type": "fade_with_text",
-        "autoplay": false,
-        "cycle_speed": 6,
-        "background": "#f2f2f2",
-        "background_gradient": ""
-      }
-    },
     "video_R4hEmq": {
       "type": "video",
       "disabled": true,
@@ -361,11 +361,25 @@
         "lazy": true
       }
     },
+    "custom_liquid_gMCDhW": {
+      "type": "custom-liquid",
+      "name": "Custom Liquid",
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": true,
+        "remove_horizontal_spacing": true,
+        "liquid": "<div class=\"black-friday-offer\">\n  <div class=\"black-friday-text\">\n    <strong>BLACK FRIDAY :</strong>\n    <span>2 ACHETÉS = 1 T-SHIRT OFFERT</span>\n  </div>\n</div>\n\n<style>\n  .black-friday-offer {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n\n    width: 100%;\n    background: #000000;\n    color: #FFFFFF;\n\n    padding: 25px 15px;\n    margin: 0;\n    box-sizing: border-box;\n  }\n\n  .black-friday-text {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    flex-wrap: wrap;\n    gap: 0.4em;\n\n    font-family: Arial, Helvetica, sans-serif;\n    font-size: clamp(14px, 4.2vw, 64px);\n    font-weight: 400;\n    line-height: 1.3;\n    text-align: center;\n    text-transform: uppercase;\n  }\n\n  .black-friday-text strong {\n    font-weight: 700;\n    color: #FFFFFF;\n  }\n\n  .black-friday-text span {\n    font-weight: 400;\n    color: #FFFFFF;\n  }\n\n  /* VERSION MOBILE */\n\n  @media screen and (max-width: 749px) {\n    .black-friday-offer {\n      padding: 14px 10px;\n    }\n\n    .black-friday-text {\n      font-size: clamp(10px, 2.9vw, 16px);\n      gap: 5px;\n    }\n  }\n\n  @media screen and (max-width: 360px) {\n    .black-friday-text {\n      font-size: 10px;\n      gap: 4px;\n    }\n  }\n</style><br>",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
     "rich_text_P333fM": {
       "type": "rich-text",
       "blocks": {
         "subheading_Ndp6QU": {
           "type": "subheading",
+          "disabled": true,
           "settings": {
             "text": "BLACK FRIDAY 2 ACHETÉS = 1 T-SHIRT OFFERT"
           }
@@ -480,251 +494,6 @@
         "heading_gradient": "",
         "product_card_background": "",
         "product_card_text_color": ""
-      }
-    },
-    "ss_scrolling_images_V6zXt8": {
-      "type": "ss-scrolling-images",
-      "blocks": {
-        "image_EKNbjw": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/CREA_IMAGE.jpg",
-            "url": ""
-          }
-        },
-        "image_NUihyy": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Designsanstitre-2025-06-07T101623.272.jpg",
-            "url": ""
-          }
-        },
-        "image_xceb6A": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Design_sans_titre_-_2024-10-18T132715.657.jpg",
-            "url": ""
-          }
-        },
-        "image_7WxbeR": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Design_sans_titre_-_2024-10-18T132632.329.jpg",
-            "url": ""
-          }
-        },
-        "image_FxMjRB": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Design_sans_titre_-_2024-10-18T133844.699.jpg",
-            "url": ""
-          }
-        },
-        "image_qnKXYR": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Design_sans_titre_-_2024-10-18T133744.689.jpg",
-            "url": ""
-          }
-        },
-        "image_hfNghy": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Design_sans_titre_-_2024-10-18T134506.692.jpg",
-            "url": ""
-          }
-        },
-        "image_exig8a": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Design_sans_titre_-_2024-10-18T134328.715.jpg",
-            "url": ""
-          }
-        }
-      },
-      "block_order": [
-        "image_EKNbjw",
-        "image_NUihyy",
-        "image_xceb6A",
-        "image_7WxbeR",
-        "image_FxMjRB",
-        "image_qnKXYR",
-        "image_hfNghy",
-        "image_exig8a"
-      ],
-      "disabled": true,
-      "name": "SS - Scrolling images",
-      "settings": {
-        "heading": "<p><strong>+4,700 QLF ONT PASSÉ COMMANDE !</strong></p>",
-        "heading_custom": false,
-        "heading_font": "josefin_sans_n4",
-        "heading_size": 20,
-        "heading_height": 130,
-        "heading_align": "center",
-        "slider_speed": 23,
-        "slider_gap": 10,
-        "slider_gap_mobile": 10,
-        "slider_mt": 50,
-        "slider_direction": "left",
-        "pause_hover": false,
-        "image_width_desktop": 250,
-        "image_width_mobile": 140,
-        "image_height_desktop": 260,
-        "image_height_mobile": 170,
-        "image_radius": 10,
-        "use_content": false,
-        "content_position": "center",
-        "content_max_width": 340,
-        "content_max_width_mobile": 340,
-        "content_padding_vertical": 30,
-        "content_padding_horizontal": 30,
-        "content_distance": 60,
-        "content_radius": 10,
-        "content_border_thickness": 0,
-        "use_shadow": false,
-        "text": "",
-        "text_custom": false,
-        "text_font": "assistant_n4",
-        "text_size": 24,
-        "text_height": 130,
-        "heading_color": "#000000",
-        "content_bg": "#ffffff",
-        "content_border_color": "#000000",
-        "text_color": "#000000",
-        "background_color": "#ffffff",
-        "background_gradient": "",
-        "border_color": "#000000",
-        "margin_top": 40,
-        "margin_bottom": 0,
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "padding_horizontal": 0,
-        "padding_horizontal_mobile": 0,
-        "full_width": true,
-        "content_width": 120,
-        "border_thickness": 0,
-        "lazy": true
-      }
-    },
-    "image_link_blocks_NkX9Xq": {
-      "type": "image-link-blocks",
-      "blocks": {
-        "item_GxBhda": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Design_sans_titre_-_2024-10-18T132632.329.jpg",
-            "stretch_image": true,
-            "link_text": "",
-            "link_url": "",
-            "background": "",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0
-          }
-        },
-        "item_YMYmzC": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Design_sans_titre_-_2024-10-18T132715.657.jpg",
-            "stretch_image": true,
-            "link_text": "",
-            "link_url": "",
-            "background": "",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0
-          }
-        },
-        "item_mtNTTx": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Design_sans_titre_-_2024-10-18T134626.663.jpg",
-            "stretch_image": true,
-            "link_text": "",
-            "link_url": "",
-            "background": "",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0
-          }
-        },
-        "item_dBxdzb": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Corrige_la_posture_en_douceur_1.jpg",
-            "stretch_image": true,
-            "link_text": "",
-            "link_url": "",
-            "background": "",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0
-          }
-        },
-        "item_4GDzgW": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Design_sans_titre_-_2024-10-18T133844.699.jpg",
-            "stretch_image": true,
-            "link_text": "",
-            "link_url": "",
-            "background": "",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0
-          }
-        },
-        "item_86qfFb": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Design_sans_titre_-_2024-10-18T133259.368.jpg",
-            "stretch_image": true,
-            "link_text": "",
-            "link_url": "",
-            "background": "",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0
-          }
-        },
-        "item_B7erLm": {
-          "type": "item",
-          "settings": {
-            "image": "shopify://shop_images/Design_sans_titre_-_2024-10-18T134328.715.jpg",
-            "stretch_image": true,
-            "link_text": "",
-            "link_url": "",
-            "background": "",
-            "text_color": "#ffffff",
-            "overlay_color": "#000000",
-            "overlay_opacity": 0
-          }
-        }
-      },
-      "block_order": [
-        "item_GxBhda",
-        "item_YMYmzC",
-        "item_mtNTTx",
-        "item_dBxdzb",
-        "item_4GDzgW",
-        "item_86qfFb",
-        "item_B7erLm"
-      ],
-      "disabled": true,
-      "name": "Image link blocks",
-      "settings": {
-        "full_width": false,
-        "block_size": "small",
-        "subheading": "",
-        "title": "",
-        "content": "",
-        "link_url": "",
-        "link_text": "",
-        "background": "",
-        "background_gradient": "",
-        "text_color": "",
-        "heading_color": "",
-        "heading_gradient": ""
       }
     },
     "rich_text_R86P8W": {
@@ -1244,21 +1013,20 @@
     }
   },
   "order": [
+    "slideshow_WzbjbT",
     "slideshow_pPBVGz",
     "rich_text_qkzh8R",
     "featured_collection_aDUdgK",
     "custom_liquid_nTQBPY",
     "productdrop_Kam7VX",
-    "slideshow_WzbjbT",
     "video_R4hEmq",
     "rich_text_43d8wa",
     "ss_scrolling_logo_cloud_5_z4EpcM",
+    "custom_liquid_gMCDhW",
     "rich_text_P333fM",
     "featured_collection_96A8gj",
     "rich_text_PjpraE",
     "featured_collection_LbPaqW",
-    "ss_scrolling_images_V6zXt8",
-    "image_link_blocks_NkX9Xq",
     "rich_text_R86P8W",
     "featured_collection_FEqqDa",
     "rich_text_g4jke4",
