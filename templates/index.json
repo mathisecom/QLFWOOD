@@ -16,7 +16,7 @@
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/Design_sans_titre_-_2026-09-26T013520.063.png",
-            "mobile_image": "shopify://shop_images/BANNER_MOBILE_-_2026-09-26T014443.098.jpg",
+            "mobile_image": "shopify://shop_images/fb3cc273-4984-46f4-9b03-c4db9b8c5336.png",
             "content_max_width": 780,
             "mobile_text_position": "place-self-center text-center",
             "desktop_text_position": "sm:place-self-center sm:text-center",
@@ -41,7 +41,7 @@
       "name": "Slideshow",
       "settings": {
         "full_width": true,
-        "allow_transparent_header": true,
+        "allow_transparent_header": false,
         "show_initial_transition": false,
         "image_size": "auto",
         "controls_type": "dots",
@@ -80,7 +80,7 @@
         "full_width": true,
         "content_width": "small",
         "text_position": "center",
-        "background": "#FFFFFF",
+        "background": "#ffffff",
         "background_gradient": "",
         "text_color": ""
       }
@@ -104,7 +104,7 @@
         "content": "",
         "link_url": "",
         "link_text": "",
-        "background": "#FFFFFF",
+        "background": "#ffffff",
         "background_gradient": "",
         "text_color": "",
         "heading_color": "",
@@ -367,7 +367,7 @@
         "subheading_Ndp6QU": {
           "type": "subheading",
           "settings": {
-            "text": "NOUVEAUTÉS !"
+            "text": "BLACK FRIDAY 2 ACHETÉS = 1 T-SHIRT OFFERT"
           }
         },
         "heading_azH7ab": {
