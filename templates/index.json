@@ -15,8 +15,8 @@
         "image_nh3xkT": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/PC_QLFWOOD.jpg",
-            "mobile_image": "shopify://shop_images/BANNER_MOBILE_11.jpg",
+            "image": "shopify://shop_images/8a16d2ef-26b3-4431-858a-0dace7a183fa.png",
+            "mobile_image": "shopify://shop_images/b7c16692-0419-4127-9ad8-ec698bd8de7d.png",
             "content_max_width": 780,
             "mobile_text_position": "place-self-center text-center",
             "desktop_text_position": "sm:place-self-center sm:text-center",
@@ -124,7 +124,7 @@
         "full_width": true,
         "content_width": "small",
         "text_position": "center",
-        "background": "#FFFFFF",
+        "background": "#ffffff",
         "background_gradient": "",
         "text_color": ""
       }
