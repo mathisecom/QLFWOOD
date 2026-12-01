@@ -564,6 +564,7 @@
         "subheading_tgkKby",
         "heading_NY3Dze"
       ],
+      "disabled": true,
       "name": "Rich text",
       "settings": {
         "full_width": true,
@@ -576,6 +577,7 @@
     },
     "featured_collection_WiPwUq": {
       "type": "featured-collection",
+      "disabled": true,
       "name": "Featured collection",
       "settings": {
         "collection": "nouveautes",
