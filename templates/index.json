@@ -16,7 +16,7 @@
           "type": "image",
           "settings": {
             "image": "shopify://shop_images/qlfwood-offres-noel-desktop.png",
-            "mobile_image": "shopify://shop_images/b7c16692-0419-4127-9ad8-ec698bd8de7d.png",
+            "mobile_image": "shopify://shop_images/qlfwood-noel-mobile-offres.png",
             "content_max_width": 780,
             "mobile_text_position": "place-self-center text-center",
             "desktop_text_position": "sm:place-self-center sm:text-center",
